@@ -4,7 +4,7 @@ I know what I bring. What's your need?
 
 Portafolio personal como Data Analyst. Convierto datos en decisiones con impacto.
 
-**Ver portafolio en vivo:** https://github.com/andreslogan1103-crypto/CamiloAndres-Delgado.github.io/new/main?filename=README.md
+**Ver portafolio en vivo:** https://github.com/andreslogan1103-crypto/CamiloAndres-Delgado.github.io/tree/main
 
 ## Sobre mí
 
